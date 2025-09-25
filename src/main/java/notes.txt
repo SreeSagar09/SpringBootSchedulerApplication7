@@ -1,0 +1,36 @@
+A Program to show how to configure simple spring boot quartz jobs and Enabling or disabling jobs by using @ConditionalOnProperty annotation:
+Programs:
+* SpringBootSchedulerApplication7Application.java
+* QuartzJobConfig.java
+* AppJob1.java
+* AppJob2.java
+* AppJob3.java
+Notes:
+* The cron allowed values and special characters:
+Field   ----- Allowed Values   ---- Allowed Special characters
+Seconds       0-59                  , - * /
+Minutes       0-59                  , - * /
+Hours         0-23                  , - * /
+Day of Month  1-31                  , - * / ? L W
+Month         1-12 or JAN-DEC       , - * /
+Day of Week   1-7 or SUN-SAT        , - * / ? L #
+Year          1970-2099             , - * /
+* Year field is optional. 
+Output:
+From main method in SpringBootSchedulerApplication7Application class.
+From AppJob2 class: Timestamp: Thu Sep 25 21:06:30 IST 2025, ThreadName: quartzScheduler_Worker-1
+From AppJob3 class: Timestamp: Thu Sep 25 21:06:34 IST 2025, ThreadName: quartzScheduler_Worker-2
+From AppJob1 class: Timestamp: Thu Sep 25 21:06:36 IST 2025, ThreadName: quartzScheduler_Worker-3
+From AppJob2 class: Timestamp: Thu Sep 25 21:06:45 IST 2025, ThreadName: quartzScheduler_Worker-4
+From AppJob4 class: Timestamp: Thu Sep 25 21:06:45 IST 2025, ThreadName: quartzScheduler_Worker-5
+From AppJob1 class: Timestamp: Thu Sep 25 21:06:48 IST 2025, ThreadName: quartzScheduler_Worker-6
+From AppJob3 class: Timestamp: Thu Sep 25 21:06:51 IST 2025, ThreadName: quartzScheduler_Worker-7
+From AppJob1 class: Timestamp: Thu Sep 25 21:07:00 IST 2025, ThreadName: quartzScheduler_Worker-8
+From AppJob2 class: Timestamp: Thu Sep 25 21:07:00 IST 2025, ThreadName: quartzScheduler_Worker-9
+From AppJob3 class: Timestamp: Thu Sep 25 21:07:00 IST 2025, ThreadName: quartzScheduler_Worker-10
+From AppJob1 class: Timestamp: Thu Sep 25 21:07:12 IST 2025, ThreadName: quartzScheduler_Worker-1
+From AppJob2 class: Timestamp: Thu Sep 25 21:07:15 IST 2025, ThreadName: quartzScheduler_Worker-2
+From AppJob3 class: Timestamp: Thu Sep 25 21:07:17 IST 2025, ThreadName: quartzScheduler_Worker-3
+From AppJob4 class: Timestamp: Thu Sep 25 21:07:20 IST 2025, ThreadName: quartzScheduler_Worker-4
+From AppJob1 class: Timestamp: Thu Sep 25 21:07:24 IST 2025, ThreadName: quartzScheduler_Worker-5
+From AppJob2 class: Timestamp: Thu Sep 25 21:07:30 IST 2025, ThreadName: quartzScheduler_Worker-6

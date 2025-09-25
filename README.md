@@ -1,0 +1,1 @@
+A Program to show how to configure simple spring boot quartz jobs and Enabling or disabling jobs by using @ConditionalOnProperty annotation:
